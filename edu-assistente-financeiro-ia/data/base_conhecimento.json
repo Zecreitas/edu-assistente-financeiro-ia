@@ -1,0 +1,56 @@
+[
+  {
+    "id": "orcamento_50_30_20",
+    "titulo": "Método de orçamento 50-30-20",
+    "palavras_chave": ["orcamento", "50 30 20", "50-30-20", "necessidades", "desejos", "poupanca", "organizar dinheiro", "planejamento financeiro", "dividir renda"],
+    "conteudo": "O método 50-30-20 é uma referência simples para organizar a renda líquida mensal. A proposta é destinar aproximadamente 50% às necessidades (moradia, alimentação básica, transporte e contas essenciais), 30% aos desejos (lazer, compras não essenciais e assinaturas) e 20% a objetivos financeiros (reserva, quitação de dívidas e metas). Os percentuais são uma orientação, não uma regra obrigatória. Em cidades ou momentos em que as despesas essenciais são altas, a pessoa pode adaptar as proporções à própria realidade. O primeiro passo é registrar a renda líquida e classificar os gastos."
+  },
+  {
+    "id": "reserva_emergencia",
+    "titulo": "Reserva de emergência",
+    "palavras_chave": ["reserva", "emergencia", "imprevisto", "seguranca financeira", "dinheiro guardado", "liquidez", "desemprego", "meses de despesas"],
+    "conteudo": "A reserva de emergência é um valor separado para despesas inesperadas ou perda temporária de renda, como uma emergência médica, conserto essencial ou desemprego. Uma referência educacional comum é acumular de três a seis meses de despesas essenciais, mas o valor adequado depende da estabilidade da renda, das responsabilidades e da realidade de cada pessoa. A reserva deve priorizar baixo risco e facilidade de resgate. Antes de escolher um produto, é importante entender liquidez, risco, custos e regras de tributação. Não é dinheiro destinado a compras planejadas ou investimentos de maior risco."
+  },
+  {
+    "id": "juros_compostos",
+    "titulo": "Juros simples e juros compostos",
+    "palavras_chave": ["juros", "juros compostos", "juros simples", "rendimento", "capitalizacao", "divida", "crescimento do dinheiro"],
+    "conteudo": "Juros são o valor cobrado pelo uso de dinheiro ou recebido por emprestar ou investir. Nos juros simples, o cálculo incide sobre o capital inicial em cada período. Nos juros compostos, os juros de cada período são incorporados ao saldo e os próximos juros incidem sobre o valor acumulado; por isso são conhecidos como juros sobre juros. O efeito depende da taxa, do prazo, da frequência de capitalização e de eventuais custos. Em uma dívida, juros compostos podem acelerar o crescimento do saldo devedor."
+  },
+  {
+    "id": "dividas_e_priorizacao",
+    "titulo": "Organização e priorização de dívidas",
+    "palavras_chave": ["divida", "dividas", "cartao", "cartao de credito", "rotativo", "atraso", "negociar", "parcelamento", "emprestimo", "endividamento"],
+    "conteudo": "Para organizar dívidas, comece listando credor, saldo devedor, taxa de juros, valor mínimo, vencimento e situação de atraso. Compare o custo efetivo das dívidas e procure entender quais crescem mais rapidamente. O crédito rotativo do cartão e o cheque especial costumam ter custos elevados, mas taxas e condições devem ser conferidas no contrato e nos canais oficiais. Antes de aceitar uma renegociação, verifique o valor total, o número de parcelas, os juros e se a prestação cabe no orçamento. Evite assumir uma nova dívida sem comparar o custo total e avaliar a capacidade de pagamento."
+  },
+  {
+    "id": "renda_fixa",
+    "titulo": "Conceito de renda fixa",
+    "palavras_chave": ["renda fixa", "cdb", "tesouro direto", "lci", "lca", "prefixado", "pos fixado", "indexado", "emissor", "vencimento"],
+    "conteudo": "Renda fixa é uma categoria de investimentos em que as regras de remuneração são definidas no momento da aplicação, embora o resultado e o preço de venda antecipada possam variar conforme o produto. Em títulos prefixados, a taxa é definida na contratação; em pós-fixados, o retorno acompanha um indicador; em títulos híbridos, há uma parcela fixa e outra ligada a um índice. CDBs são emitidos por bancos, enquanto títulos do Tesouro Direto são títulos públicos federais. Cada produto tem riscos, prazos, liquidez, tributação e custos próprios. Renda fixa não significa ausência de risco ou garantia de retorno em qualquer situação."
+  },
+  {
+    "id": "cdi_e_selic",
+    "titulo": "Diferença entre CDI e Selic",
+    "palavras_chave": ["cdi", "selic", "taxa", "taxa basica", "benchmark", "100% do cdi", "indicador", "juros do mercado"],
+    "conteudo": "A Selic é a taxa básica de juros da economia brasileira, definida pelo Comitê de Política Monetária do Banco Central. O CDI é uma taxa de referência associada a operações de empréstimo de curtíssimo prazo entre instituições financeiras e costuma acompanhar de perto a Selic. Quando um produto anuncia rendimento de 100% do CDI, significa que sua remuneração bruta acompanha integralmente a variação desse indicador durante o período, conforme as regras do produto. O valor atual das taxas muda ao longo do tempo e não faz parte desta base estática; consulte o Banco Central ou a instituição responsável para obter o dado atualizado."
+  },
+  {
+    "id": "diversificacao_e_risco",
+    "titulo": "Diversificação e relação entre risco e retorno",
+    "palavras_chave": ["diversificacao", "risco", "retorno", "perfil de investidor", "carteira", "investimentos", "acoes", "fundos", "volatilidade"],
+    "conteudo": "Diversificar significa distribuir recursos entre diferentes ativos, emissores, prazos ou classes para reduzir a dependência de um único investimento. A diversificação pode reduzir riscos específicos, mas não elimina o risco de perdas. Em geral, a possibilidade de retornos maiores vem acompanhada de maior incerteza e oscilações. A avaliação de um investimento deve considerar objetivo, prazo, necessidade de liquidez, tolerância a perdas, custos e riscos. Esta base explica conceitos e não indica ativos, percentuais de carteira ou operações de compra e venda."
+  },
+  {
+    "id": "cartao_credito",
+    "titulo": "Uso consciente do cartão de crédito",
+    "palavras_chave": ["cartao", "cartao de credito", "fatura", "limite", "rotativo", "parcelar", "compra", "pagamento minimo"],
+    "conteudo": "O cartão de crédito permite concentrar pagamentos em uma fatura, mas o limite não representa renda adicional. Acompanhar compras realizadas, data de fechamento e vencimento ajuda a evitar surpresas. Sempre que possível, pagar o valor integral da fatura evita a entrada no crédito rotativo. O pagamento mínimo ou o atraso pode gerar juros, encargos e consequências previstas no contrato. Antes de parcelar uma compra, avalie o valor total, a quantidade de parcelas e o impacto nos próximos meses."
+  },
+  {
+    "id": "analise_gastos",
+    "titulo": "Como analisar receitas e despesas",
+    "palavras_chave": ["gasto", "gastos", "gastando", "gastar", "gastei", "despesa", "despesas", "transacao", "transacoes", "categoria", "saldo", "receita", "receitas", "onde gasto", "maior gasto", "analise financeira", "orcamento"],
+    "conteudo": "Uma análise financeira básica separa receitas e despesas, soma os valores de cada grupo e calcula o saldo do período (receitas menos despesas). Agrupar despesas por categoria ajuda a identificar quais grupos concentram os gastos. Uma categoria com maior valor não é automaticamente um desperdício: moradia, alimentação e transporte podem ser necessidades. A análise deve considerar o período, a qualidade dos registros e despesas que podem não estar na amostra. Neste projeto, os dados usados são apenas demonstrativos e fictícios."
+  }
+]

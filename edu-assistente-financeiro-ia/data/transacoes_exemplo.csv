@@ -1,0 +1,10 @@
+data,descricao,categoria,tipo,valor
+2026-11-05,Salário,Renda,receita,3500.00
+2026-11-06,Aluguel,Moradia,despesa,1200.00
+2026-11-08,Supermercado,Alimentação,despesa,420.00
+2026-11-12,Compras de mercado,Alimentação,despesa,175.00
+2026-11-14,Transporte,Transporte,despesa,160.00
+2026-11-18,Internet,Moradia,despesa,100.00
+2026-11-20,Streaming,Lazer,despesa,39.90
+2026-11-22,Farmácia,Saúde,despesa,74.50
+2026-11-28,Restaurante,Alimentação,despesa,95.00
